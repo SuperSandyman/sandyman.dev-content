@@ -71,5 +71,15 @@
     ],
     "date": "2026-07-20",
     "draft": true
+  },
+  {
+    "slug": "2026-final-post",
+    "excerpt": "## GitHub",
+    "directory": "draft",
+    "title": "2026年の振り返り",
+    "tags": [],
+    "categories": [],
+    "date": "2026-12-31",
+    "draft": true
   }
 ]
