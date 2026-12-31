@@ -868,5 +868,19 @@
     ],
     "date": "2026-04-18",
     "draft": false
+  },
+  {
+    "slug": "2026-final-post",
+    "excerpt": "2026年の振り返りをしていきます。",
+    "directory": "posts",
+    "title": "2026年の振り返り",
+    "tags": [
+      "振り返り"
+    ],
+    "categories": [
+      "ブログ"
+    ],
+    "date": "2026-12-31",
+    "draft": false
   }
 ]
